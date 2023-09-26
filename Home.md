@@ -9,4 +9,5 @@
 1，信息全部来自互联网<br>
 2，按照字母序<br><br>
 机场评测站点：<br>
-SpeedCAT 闪电猫机场
+https://2024vpn.net/stable-proxy-nodes-faster-than-vpn/
+
