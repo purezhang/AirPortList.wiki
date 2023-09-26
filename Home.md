@@ -1,4 +1,13 @@
+注：
+1，信息全部来自互联网
+2，按照字母序
+
 |机场名称|建成时间|第一次收录|最近一次更新|套餐简述|网站链接|机场评测收录|
 |-|-|-|-|-|-|-|
-|AmyTele|待更新| WgetCloud 全球加速<br>WgetCloud 全球加速<br>WgetCloud 全球加速<br>WgetCloud 全球加速<br>WgetCloud 全球加速WgetCloud 全球加速WgetCloud 全球加速| | | 2024 稳定翻墙机场推荐 - https://2024vpn.net/stable-proxy-nodes-faster-than-vpn<br>毒药机场评测 - |
+|AmyTele|待更新| | | | | |
+|WgetCloud 全球加速| | | |基础专线：月付：￥49/月，120G流量/月。季付：￥147/季，180G流量/月。年付：￥588/年，240G流量/月。<br>优质专线：月付：￥59/月，120G流量/月。季付：￥177/季，180G流量/月。年付：￥708/年，240G流量/月。<br>精品专线：月付：￥69/月，120G流量/月。季付：￥207/季，180G流量/月。年付：￥828/年，240G流量/月。 | | 2024 稳定翻墙机场推荐 - https://2024vpn.net/stable-proxy-nodes-faster-than-vpn<br>毒药机场评测 - |
+|SpeedCAT 闪电猫机场 | | | | | | |
 | | | | | | | |
+
+机场评测站点：
+SpeedCAT 闪电猫机场
