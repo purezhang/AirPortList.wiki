@@ -1,4 +1,5 @@
-
+机场名称（Name） | 套餐简述 | 机场评测收录（Information Source） | 其他说明 | 机场类型（Type） | 创建时间（Creation Time） | 收录时间（Collection Time） | 最近一次更新（Last Seen）
+-- | -- | -- | -- | -- | -- | -- | --
 
 机场名称（Name） | 套餐简述 | 机场评测收录（Information Source） | 其他说明 | 机场类型（Type） | 创建时间（Creation Time） | 收录时间（Collection Time） | 最近一次更新（Last Seen）
 -- | -- | -- | -- | -- | -- | -- | --
